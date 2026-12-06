@@ -1,15 +1,19 @@
 field,display_name,browse_link,external_link
-title,Title,
-creator,Creator,
-date,Date Created,
-description,Description,
-subject,Subjects,true
-location,Location
-latitude,Latitude
-longitude,Longitude
-source,Source
-identifier,Source Identifier,,
-type,Type,
-format,Format,
-rights,Rights,
-rightsstatement,Rights Statement,,true
+title,Project Name,,
+program,Program,true,
+subject,Industry,true,
+defense_subsector,Defense Subsector,true,
+location,Construction Location as Listed,,
+construction_type,Type of Construction,,
+construction_start,Construction Start,,
+construction_end_year,Construction End Year,,
+contract_date,Contract Date,,
+commissioning_date,Commissioning Date,,
+supplier_countries,Equipment Supplier Countries,,
+cumulative_investment_100m_cny,Cumulative Investment (100 million CNY),,
+description,Capacity and Project Notes,,
+mapping_place,Place Shown on Map,,
+coordinate_note,What the Map Point Represents,,
+coordinate_source,Coordinate Source,,
+project_id,Project ID,,
+source_url,Project Directory Entry Source,,true
