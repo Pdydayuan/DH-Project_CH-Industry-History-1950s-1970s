@@ -1,5 +1,7 @@
 field,display_name,search
-date,Date,true
-creator,Creator,true
-subject,Subjects,true
-location,Location,true
+program,Program,true
+subject,Industry,true
+date,Construction Start Year,true
+location,Construction Location as Listed,true
+mapping_place,Mapped Place,true
+coordinate_note,Location Precision,
