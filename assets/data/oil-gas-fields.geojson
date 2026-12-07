@@ -1,0 +1,103 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1,
+     46.59
+    ]
+   },
+   "properties": {
+    "name": "Daqing oil field",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.07,
+     41.12
+    ]
+   },
+   "properties": {
+    "name": "Liaohe oil field (Panjin)",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.67,
+     37.43
+    ]
+   },
+   "properties": {
+    "name": "Shengli oil field (Dongying)",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.46,
+     38.84
+    ]
+   },
+   "properties": {
+    "name": "Dagang oil field (Tianjin)",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.64,
+     35.71
+    ]
+   },
+   "properties": {
+    "name": "Changqing oil field (Qingyang)",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.67,
+     29.53
+    ]
+   },
+   "properties": {
+    "name": "Sichuan Basin gas fields (Weiyuan)",
+    "note": "Approximate city-level location, for reference only"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.99,
+     41.11
+    ]
+   },
+   "properties": {
+    "name": "Anshan refinery",
+    "note": "Approximate city-level location, for reference only"
+   }
+  }
+ ]
+}
