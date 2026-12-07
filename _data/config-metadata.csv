@@ -1,5 +1,6 @@
 field,display_name,browse_link,external_link
 title,Project Name,,
+title_zh,Chinese Project Name,,
 program,Program,true,
 subject,Industry,true,
 defense_subsector,Defense Subsector,true,
