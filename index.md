@@ -11,6 +11,6 @@ Where did China build its major industrial projects in the 1950s and 1970s? This
 
 ### Reading the map
 
-The map includes 142 of the 150 entries from the 156 Projects program and 5 of the 26 Four-Three Scheme entries. Most of the later program’s projects still lack coordinates in this dataset, so the map alone cannot show how the two programs differed in geographic reach. Use the full project directory to compare their listed locations.
+The map includes 142 of the 150 entries from the 156 Projects program and all 26 Four-Three Scheme entries. Eight entries from the earlier program do not yet have coordinates. The full project directory lists the construction location of every entry. A separate map layer marks the approximate locations of major oil and gas fields, which supplied feedstock to several Four-Three plants.
 
 Map points mark cities, counties, or districts. Several projects can share a point. Open a record to see the construction location given in the source and the place used for mapping.
