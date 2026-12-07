@@ -20,6 +20,16 @@ This consumption orientation describes the complete-plant projects. The January 
 
 The Northeast held 56 of the 150 earlier projects. It formed the largest regional group, although it fell short of a majority, and the Northwest followed with 32. In the later program, the Northeast held 4 of 26 projects, and the Northwest held none. North China formed the largest later group with seven projects, followed by East China with six and the Southwest with five. The shift therefore cannot be summarized as a movement southward. East China and the Southwest gained share, while the share of Central China barely changed. South China entered the later directory through a single project, the Guangzhou Fertilizer Plant.
 
+Figures 1 and 2 map the two programs with the same projection and the same symbol scale, so the circle sizes are directly comparable. Each circle marks a modern city or county reference point, not a factory site.
+
+![Map of the 156 Projects, showing the number of projects at each mapped place]({{ '/assets/img/map-156-projects.png' | relative_url }}){: .img-fluid .border}
+
+*Figure 1. The 156 Projects by mapped place. The map shows 142 of the 150 projects; eight lack coordinates.*
+
+![Map of the Four-Three Scheme projects, showing the number of projects at each mapped place]({{ '/assets/img/map-43-projects.png' | relative_url }}){: .img-fluid .border}
+
+*Figure 2. The Four-Three Scheme projects by mapped place. The map shows all 26 projects.*
+
 | Region | 156 Projects: count (% of 150) | Four-Three Scheme: count (% of 26) |
 |:---|---:|---:|
 | Northeast | 56 (37.3%) | 4 (15.4%) |
