@@ -1,0 +1,30 @@
+﻿enterprise,book_page,gross_output_10k_yuan,net_output_10k_yuan,fixed_assets_net_10k_yuan,working_capital_10k_yuan,sales_10k_yuan,employees,labor_productivity_yuan_per_worker,note
+峰峰矿务局,497,47095,20832,48523,10542,71952,86358,4796,OCR text; spot-checked
+潞安矿务局,498,26011,13318,47634,7205,28627,23935,10149,OCR text; not yet checked against page image
+阜新矿务局,499,38103,9250,83695,10021,59562,89215,4012,OCR text; not yet checked against page image
+抚顺矿务局,501,57304,21532,88133,15147,80534,168133,4351,checked against page image
+通化矿务局,502,10265,2234,33734,4876,19897,47909,2190,OCR text; not yet checked against page image
+鹤岗矿务局,505,64811,26897,204444,14230,86841,105656,4306,OCR text; not yet checked against page image
+焦作矿务局,507,19800,4446,37783,6023,32344,61490,2990,OCR text; not yet checked against page image
+太原第一热电厂,509,8696,2756,3592,408,1725,2297,38930,OCR text; not yet checked against page image
+三门峡水利枢纽管理局,510,3157,832,49540,315,3153,1834,27940,checked against page image
+佳木斯发电厂,512,11032,3252,12881,408,,2452,37950,checked against page image
+富拉尔基发电总厂,513,22370,4045,35546,2471,,4650,52339,blank fields not found in OCR text; check page
+丰满发电厂,515,15281,13569,9907,193,3426,1308,107383,OCR text; not yet checked against page image
+包头第一热电厂,516,12402,4947,14784,627,2341,2136,55960,OCR text; not yet checked against page image
+包头第二热电厂,516,8498,3384,4157,407,,1890,46885,blank fields not found in OCR text; check page
+阜新发电厂,518,21236,9262,5313,679,,3188,59405,blank fields not found in OCR text; check page
+大连发电总厂,518,13586,5362,10972,867,12824,2911,39541,checked against page image
+抚顺发电厂,519,11017,,750,569,11647,2994,26736,checked against page image; net output not reported; fixed assets printed as 750
+重庆发电厂,520,14270,2530,34438,764,,3194,44902,blank fields not found in OCR text; check page
+青山热电厂,521,19956,4539,,1040,18730,3145,52843,blank fields not found in OCR text; check page
+洛阳热电厂,522,8649,2168,3516,746,8741,1914,40518,OCR text; not yet checked against page image
+郑州热电厂,523,5392,4790,2474,331,1619,2279,23657,OCR text; not yet checked against page image
+吉林铁合金厂,553,37608,12257,14617,11218,47549,7702,47057,OCR text; not yet checked against page image
+白银有色金属公司,566,47873,15012,57399,21319,47619,31246,18458,checked against page image
+抚顺铝厂,567,46200,13677,15027,4820,42250,11454,2855,OCR text; not yet checked against page image
+株洲硬质合金厂,568,21386,7360,7368,6483,20712,7528,24824,OCR text; not yet checked against page image
+哈尔滨锅炉厂,610,32764,100043,11740,23636,35457,9434,32237,"checked against page image; net output printed as 100043, larger than gross output, probably a misprint in the source"
+武汉重型机床厂,612,8045,2884,3760,7537,7559,9877,5910,OCR text; not yet checked against page image
+哈尔滨汽轮机厂,613,16491,5476,14886,23589,16892,10313,15990,OCR text; not yet checked against page image
+哈尔滨量具刃具厂,614,9282,3536,3761,3647,9611,6974,10772,OCR text; not yet checked against page image
