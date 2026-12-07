@@ -68,7 +68,7 @@ This project maps where the two programs placed their plants, but it does not ye
 
 I have not found comparable studies of the Four-Three Scheme. Its plants entered production between 1976 and 1983, so their local effects overlapped with the early reform period. A further stage of this project could link both directories to city populations in the censuses of 1953, 1964, and 1982 and to enterprise records, in order to compare the trajectories of host cities across the two programs.
 
-[Explore the project map]({{ '/map.html' | relative_url }}) · [Sources and methods]({{ '/about.html' | relative_url }})
+[Explore the project map]({{ '/map.html' | relative_url }}) · [Sources and methods]({{ '/data.html' | relative_url }}#sources-and-methods)
 
 ## Sources
 
