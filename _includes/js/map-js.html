@@ -22,7 +22,7 @@
     var geodata = { "type": "FeatureCollection", "features": [ 
     {% for item in items %}
     { "type":"Feature", "geometry":{ "type":"Point", "coordinates":[{{ item.longitude | strip }},{{ item.latitude | strip }}] }, "properties":
-    { "title": {{ item.title | jsonify }}, 
+    { "_mapProgram": {{ item.program | jsonify }}, "title": {{ item.title | jsonify }}, 
     {% for f in fields %}{{ f.field | jsonify }}: {{ item[f.field] | jsonify }},{% endfor %}{% if item.youtubeid %} "youtube": {{ item.youtubeid | jsonify }}, {% endif %}
     "format": {{ item.format | jsonify }}, {% if  item.filename contains '/' %}"filename": "{{ item.filename }}" {% else %}"filename":{{ '/objects/' | relative_url | append: item.filename | jsonify }}{% endif %}, "link": "{% if item.parentid %}{{ item.parentid }}#{{ item.objectid }}{% else %}{{ item.objectid }}{% endif %}", "id": {{ item.objectid | jsonify }} } }{% unless forloop.last %}, {% endunless %}{% endfor %}
     ]};
@@ -84,25 +84,44 @@
     /* add fullscreen control */ 
     map.addControl(new L.Control.Fullscreen());
 
+    const colors = { "156 Projects": "#375D78", "Four-Three Scheme": "#AD572F" };
+    const other = "#666666";
+    function programIcon(program) {
+        const color = colors[program] || other;
+        return L.divIcon({className: "", iconSize: [16,16], iconAnchor: [8,8],
+            html: '<span aria-hidden="true" style="display:block;width:16px;height:16px;box-sizing:border-box;border-radius:50%;border:2px solid white;box-shadow:0 0 2px #444;background:'+color+'"></span>'});
+    }
+    function groupIcon(cluster) {
+        const children = cluster.getAllChildMarkers();
+        const counts = {};
+        children.forEach(m => {const k = m.options.programLabel; counts[k]=(counts[k]||0)+1;});
+        let end=0;
+        const stops=[], labels=[];
+        Object.keys(counts).sort().forEach(k => {
+            const start=end; end+=counts[k]*100/children.length;
+            stops.push((colors[k]||other)+' '+start+'% '+end+'%');
+            labels.push((colors[k] ? k : 'Other')+': '+counts[k]);
+        });
+        const bg=stops.length===1 ? (colors[Object.keys(counts)[0]]||other) : 'conic-gradient('+stops.join(',')+')';
+        return L.divIcon({className:"",iconSize:[34,34],iconAnchor:[17,17],
+            html:'<span title="'+labels.join('; ')+'" style="display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid white;box-sizing:border-box;background:'+bg+'"><span style="border-radius:50%;background:white;color:#222;font:bold 12px/22px sans-serif;text-align:center;min-width:22px">'+children.length+'</span></span>'});
+    }
+    const legend=L.control({position:"bottomleft"});
+    legend.onAdd=function(){
+        const el=L.DomUtil.create("div");
+        el.style.cssText="background:white;color:#222;padding:6px 10px;border-radius:4px;box-shadow:0 1px 4px #999;font:13px/1.5 sans-serif";
+        el.innerHTML="<strong>Industrial program</strong>"+Object.entries(colors).map(([k,c])=>'<div><span style="color:'+c+'">●</span> '+k+'</div>').join("")+'<small>Numbers count projects.</small>';
+        L.DomEvent.disableClickPropagation(el);
+        return el;
+    };
+    legend.addTo(map);
+
     {% if site.data.theme.map-cluster == true %}
     /* create cluster group */
     var markers = L.markerClusterGroup({ 
         maxClusterRadius: {{ site.data.theme.map-cluster-radius | default: 15 }}, 
-        singleMarkerMode: true,
-        iconCreateFunction: function(cluster) {
-            /* custom icon function, tweak default to add more alt text */
-            var childCount = cluster.getChildCount();
-            var csize;
-            if (childCount < 10) {
-                csize = 'small';
-            } else if (childCount < 100) {
-                csize = 'medium';
-            } else {
-                csize = 'large';
-            }
-            var c = ' marker-cluster-' + csize;
-            return new L.DivIcon({ html: '<div><span class="visually-hidden">' + csize +' cluster of </span><span>' + childCount + '</span><span class="visually-hidden"> items</span></div>', className: 'marker-cluster' + c, iconSize: new L.Point(40, 40) });
-        }
+        singleMarkerMode: false,
+        iconCreateFunction: groupIcon
         {% if site.data.theme.map-search == true %}, removeOutsideVisibleBounds: false{% endif %} 
     });{% endif %}
 
@@ -149,7 +168,9 @@
     }
     /* function to add objects to map */
     function objectMarkers(feature,latlng) {
-        var marker = L.marker(latlng, {alt: feature.properties.title});
+        var program = feature.properties._mapProgram;
+        var label = feature.properties.title + " — " + program;
+        var marker = L.marker(latlng, {icon: programIcon(program), title: label, alt: label, programLabel: program});
         {% if site.data.theme.map-cluster == true %}markers.addLayer(marker);{% endif %}
         return marker;
     }
