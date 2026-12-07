@@ -43,7 +43,7 @@ The Four-Three Scheme widened the range of foreign suppliers, and central planne
 
 This comparison covers two selected national programs. The later directory includes twenty-six complete-plant projects and excludes separate equipment imports, such as the 43 sets of mechanized coal-mining equipment (Chen, *Guoshi yishu*, 16). The absence of coal projects from that directory therefore provides weak evidence that coal had lost importance. Within these limits, the records support a more specific conclusion. Planners first used capital-intensive plants to build complementary industrial capacities, and they later used this import program increasingly to relieve particular production bottlenecks. The regional shift combined investment in new locations with new uses for industrial sites that the earlier program had established.
 
-[Explore the project map]({{ '/map.html' | relative_url }}) · [Sources and methods]({{ '/about.html' | relative_url }})
+[Explore the project map]({{ '/map.html' | relative_url }}) · [Sources and methods]({{ '/data.html' | relative_url }}#sources-and-methods)
 
 ## Sources
 
