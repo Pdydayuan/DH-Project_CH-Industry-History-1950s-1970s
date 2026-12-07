@@ -59,7 +59,7 @@
         "Esri Imagery": Esri_WorldImagery,
         "Open Street Map": OpenStreetMap_Mapnik
     };
-    L.control.layers(baseMaps).addTo(map);
+    var layerControl = L.control.layers(baseMaps).addTo(map);
     /* load base map */
     {{ site.data.theme.map-base | default: 'Esri_WorldStreetMap' }}.addTo(map);
 
@@ -181,6 +181,21 @@
         pointToLayer: objectMarkers
     }){% if site.data.theme.map-cluster != true %}.addTo(map);{% else %};
     map.addLayer(markers);{% endif %}
+
+    /* reference layer: approximate locations of oil and gas fields */
+    fetch('{{ "/assets/data/oil-gas-fields.geojson" | relative_url }}')
+        .then(function (response) { return response.json(); })
+        .then(function (data) {
+            var oilGas = L.geoJson(data, {
+                pointToLayer: function (feature, latlng) {
+                    return L.circleMarker(latlng, { radius: 8, color: '#333333', weight: 1, fillColor: '#e08a00', fillOpacity: 0.6 });
+                },
+                onEachFeature: function (feature, layer) {
+                    layer.bindPopup('<strong>' + feature.properties.name + '</strong><br>' + feature.properties.note);
+                }
+            }).addTo(map);
+            layerControl.addOverlay(oilGas, 'Oil and gas fields (approximate)');
+        });
 
     {% if site.data.theme.auto-center-map == true %}
     /* if no location was specified in the URL query parameters, auto center the map */
